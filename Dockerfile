@@ -1,4 +1,4 @@
-FROM nginx:1.30.6
+FROM nginx:1.31.0
 
 ADD ./setup-config.sh /docker-entrypoint.d/99-setup-config.sh
 
